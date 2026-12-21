@@ -8,7 +8,7 @@ brew install maluramichael/tap/<name>
 
 | Name | Type | Description |
 |---|---|---|
-| [`kadrell`](https://kadrell.malura.de) | Cask | Keep all parallel Claude Code sessions visible in one window (macOS 15+) |
+| [`kadrell`](https://kadrell.malura.de) | Cask | Keep all parallel Claude Code and Codex sessions visible in one window (macOS 15+, Apple Silicon) |
 
 ## How updates work
 

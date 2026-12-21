@@ -4,7 +4,7 @@ cask "kadrell" do
 
   url "https://kadrell.malura.de/download/Kadrell-#{version}.dmg"
   name "Kadrell"
-  desc "Keep all parallel Claude Code sessions visible in one window"
+  desc "Keep all parallel Claude Code and Codex sessions visible in one window"
   homepage "https://kadrell.malura.de/"
 
   livecheck do
@@ -15,6 +15,7 @@ cask "kadrell" do
   end
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "Kadrell.app"
