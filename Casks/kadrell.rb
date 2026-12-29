@@ -1,6 +1,6 @@
 cask "kadrell" do
-  version "2.1.4"
-  sha256 "a11dd1da05f28d94cb933a8653033ae691fc23f69b169c8d2f79d8514f8ab270"
+  version "2.2.0"
+  sha256 "b763063d13a8552e92a4fa298dea8740475f442957709342526c3897db90464f"
 
   url "https://kadrell.malura.de/download/Kadrell-#{version}.dmg"
   name "Kadrell"
